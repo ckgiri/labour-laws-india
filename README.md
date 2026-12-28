@@ -19,260 +19,303 @@
 
 ---
 
-You did the work. The money has not come. Rent is due, and you are afraid that asking too loudly will cost you the job.
+You did the work, and the money has not come. You are afraid to ask too loudly, because you need the job.
 
-The law gives you dates, and most people have never been told what they are. India's work laws also changed on 21 November 2025, when four new laws, called the labour codes, replaced 29 old ones. Many websites still describe the old rules.
+The law gives your company fixed dates to pay you. This page tells you those dates, what to say, and who can help for free.
 
-This page explains the new ones in everyday words. **Last checked: 28 December 2026.**
+India's work laws changed on 21 November 2025. Many websites still show the old rules. This page has the new ones. **Last checked: 28 December 2026.**
 
 > [!TIP]
-> **Only have two minutes?**
-> 1. Save your offer letter, salary slips and bank statement somewhere outside your office laptop.
-> 2. Ask for your money in writing. An email is enough to start.
-> 3. Do not sign a paper saying "all dues received" until the money is in your bank.
-> 4. Call **15100** for free legal help.
+> **Only have two minutes? Do these four things.**
+> 1. Save your offer letter, salary slips and bank statement on your own phone.
+> 2. Ask for your money by email. Now you have proof that you asked.
+> 3. Do not sign "all dues received" until the money is in your bank.
+> 4. Call **15100**. It is a free government legal helpline.
+
+**What happened to you?**
+
+| Your problem | Go here |
+|---|---|
+| My salary is late | [Salary not paid](#salary-not-paid) |
+| I left, and my last salary has not come | [Leaving a job](#leaving-a-job) |
+| They are asking me to resign | [Asked to go](#asked-to-go) |
+| PF is cut from my pay, but my PF account does not show it | [PF missing](#pf-cut-but-not-deposited) |
+| I am pregnant, or someone is harassing me at work | [Women at work](#women-at-work) |
+| I want to complain | [Where to complain](#where-to-complain) |
+
+**Words you will meet**
+
+| Word | What it means |
+|---|---|
+| **Basic** | The main part of your salary, before extras such as travel or house rent money |
+| **PF** | Provident fund. Savings for later, cut from your pay each month. Your company adds money too |
+| **UAN** | Your PF number. It stays the same when you change jobs |
+| **Gratuity** | A one-time payment from the company for working there a long time |
+| **Notice period** | The days you keep working after you resign |
+| **Relieving letter** | A letter that says you have left and the company has let you go |
+| **Labour office** | The government office that handles complaints about pay and work |
 
 ## Your rights on one page
 
-| Your question | What the law says |
+| Your question | The answer |
 |---|---|
-| When must I be paid? | If you are paid monthly, before the end of the **7th day** of the next month |
-| When do I get my last salary? | Within **two working days** of resigning or being removed |
-| Can they cut any amount? | No. Only for reasons listed in the law, and normally no more than **half** your wages |
-| Do I get a salary slip? | Yes, on or before the day you are paid |
-| Do I get an appointment letter? | Yes, workers must get one in writing |
-| What are normal hours? | **48 hours a week** in most jobs |
-| What is overtime worth? | **Twice** the normal rate, where overtime rules cover you |
-| What if they pay below the minimum wage? | It is against the law in every kind of work |
-| How long do I have to claim unpaid wages? | **Three years**. A later claim needs a good reason |
+| When must my salary come? | By the end of the **7th** of the next month, if you are paid monthly |
+| When must my last salary come? | Within **two working days** of leaving |
+| Can they cut money from my pay? | Only for reasons the law allows, and normally not more than **half** |
+| Must they give me a salary slip? | Yes, on or before the day you are paid |
+| Must they give me an appointment letter? | Yes, workers must get one |
+| How many hours is normal? | **48 hours a week** in most jobs |
+| What do I get for extra hours? | **Double pay**, if the overtime rules cover you |
+| How much paid leave do I get? | Workers get **1 day for every 20 days worked**, once they have worked 180 days in the year |
+| Can they pay less than the minimum wage? | No, in any kind of work |
+| How late can I complain about unpaid salary? | Up to **three years** later. After that you need a good reason |
 
-These are the main national rules. Your state sets its own minimum wage and may add details, and only some states have finished their new rules. If your contract or state law gives you something better, you usually keep it.
+Your state sets its own minimum wage and may add more rules. If your contract or state gives you something better, you usually keep it.
 
 ## Are you covered?
 
-The law uses two words that sound the same. The difference decides which rights you have.
+The law uses two words, "employee" and "worker". Some rights are only for workers.
 
-| Word | Who it means | What you get |
+| Word | Who | Rights |
 |---|---|---|
-| **Employee** | Almost everyone on a payroll, managers included | Salary on time, last salary in two working days, minimum wage, limits on cuts |
-| **Worker** | Most employees, except managers and supervisors who earn more than ₹18,000 a month | All of that, plus notice and money when a job is cut, paid leave under the national law, and a complaints committee |
+| **Employee** | Almost everyone on a payroll, managers too | Salary on time, last salary in two working days, minimum wage, limits on cuts |
+| **Worker** | Most employees. Managers are left out. So are supervisors who earn more than ₹18,000 a month | All of the above, and also paid leave, and notice and money if the job is cut |
 
-Your real daily work counts. A grand job title does not make you a manager.
+What you do each day decides this. Being called a "manager" does not make you one.
 
-- **Contract staff:** the contractor must pay you. If the contractor does not, the company where you work must.
-- **Fixed-term staff:** you get the same benefits as permanent staff doing the same work.
-- **Apprentices** under the Apprentices Act are not covered by these wage rules. Interns are often outside them too.
-- **Freelancers** are not employees. See [the question below](#questions-people-ask).
-- **Delivery and ride app workers** can register on [eShram](https://eshram.gov.in/) for government benefits. Being registered does not mean money comes by itself. The helpline is 14434.
+- **You work through a contractor:** the contractor must pay you. If they do not, the company where you work must pay.
+- **You have a job with an end date:** you get the same benefits as permanent staff doing the same work.
+- **You are an apprentice or intern:** these pay rules often do not cover you. Call 15100 to check.
+- **You are a freelancer:** you are not an employee. See [Questions](#questions-people-ask).
+- **You deliver or drive for an app:** sign up on [eShram](https://eshram.gov.in/) to be considered for government benefits. The helpline is 14434.
 
 ## Salary not paid
 
-Go one step at a time. Keep every reply.
+Do one step at a time, and save every reply.
 
-- [ ] **Day 1: collect proof.** Offer letter, salary slips, bank statement, attendance and messages about pay. Take only papers about yourself, and leave company files alone.
-- [ ] **Day 1: write to HR and your manager.** Use [letter 1](#1-my-salary-has-not-been-paid). Give the month, the amount and a date to reply by.
-- [ ] **Day 8: write once more.** Say that you will go to the labour office next.
-- [ ] **Day 10: complain.** Pick the right office in [Where to complain](#where-to-complain). It costs nothing to ask for help there.
-- [ ] **Not sure or scared? Call 15100** before you complain.
+- [ ] **Day 1: collect your proof.** You need your offer letter, salary slips, bank statement and messages about pay. Take only papers about you.
+- [ ] **Day 1: send an email.** Copy [letter 1](#1-my-salary-has-not-been-paid) and send it to HR and your manager.
+- [ ] **Day 8: send one more email.** Say you will go to the labour office next.
+- [ ] **Day 10: complain.** Find the right office in [Where to complain](#where-to-complain).
 
-If others have not been paid either, go together. One claim can cover many employees, and a registered union can file it for its members.
+If other people have not been paid, go together. One complaint can cover many people.
 
-The officer can order the company to pay your wages and can add extra money on top. The law asks for a decision within three months. Real cases can take longer.
+The officer can order the company to pay you, and can add extra money for you. The law asks for a decision in three months. It can take longer.
 
 > [!WARNING]
-> Three years sounds like plenty of time. If the company is closing or running out of money, act this week.
+> If the company is closing or has no money, do not wait. Complain this week.
 
 ## Leaving a job
 
-**Your salary.** Wages are due within two working days of your last day. Many companies still say "45 days". That habit does not change the law for wages. Bonuses and some other payments can come later.
+**Your last salary** must come within two working days. Many companies say "45 days". For your salary, the law says two. A bonus can come later.
 
-**Your gratuity.** This is a thank-you payment for long service, about 15 days' wages for each year.
+**Your gratuity** usually needs five years in the job. If your job had an end date, one year is enough. The company has 30 days to pay.
 
-- It usually needs five years in the job.
-- Fixed-term staff can get it after one year.
-- The company has 30 days to pay it.
-- The current upper limit is ₹20 lakh.
+> **Example:** your last monthly basic pay is ₹26,000 and you worked 6 years.
+> Divide by 26, then multiply by 15. That is ₹15,000 for each year.
+> For 6 years, you get **₹90,000**.
 
-**Your unused leave.** Workers can ask for money for leave they have not taken.
+If you worked more than six extra months, that counts as one more year. The most you can get by law is ₹20 lakh.
 
-**Your notice period.** It comes from your contract, so read that first. If you leave early, the company may ask for the pay for the days you did not work.
+**Your unused leave** can be paid out, if you are a worker.
 
-**A bond.** Some companies ask you to pay if you leave before a fixed time. In May 2025 the Supreme Court accepted a government bank's bond of three years or ₹2 lakh. It looked at the bank's real cost of hiring. So a bond can be valid, and an unfair amount can still be questioned. Speak to a lawyer before you pay.
+**Your notice period** is written in your contract. If you leave early, the company may ask you to pay for the days you missed.
 
-Before your last day, get these:
+**A bond** is a promise to pay if you leave too soon. Some bonds are allowed. In 2025 the Supreme Court accepted one from a government bank: stay three years or pay ₹2 lakh. If your amount looks unfair, talk to a lawyer before you pay.
 
-- [ ] Your resignation accepted in writing, with your last date
-- [ ] All salary slips and your Form 16 tax papers
-- [ ] A relieving letter and an experience letter
-- [ ] Your PF account number (UAN), linked to your own mobile number
-- [ ] A list of the final amount, line by line
+**Get these before your last day:**
+
+- [ ] An email that accepts your resignation and gives your last date
+- [ ] All your salary slips, and Form 16 for your taxes
+- [ ] Your relieving letter and experience letter
+- [ ] Your UAN, linked to your own mobile number
+- [ ] A list of the final amount, with every cut explained
 
 ## Asked to go
 
-Do not sign anything in the meeting. Say this: **"Please send it to me by email. I will read it and reply."**
+Do not sign anything in the meeting. Say: **"Please email it to me. I will read it and reply."**
 
-If they ask you to resign, take a day to think. A resignation looks like your own choice, and it can cost you money you would get if the company ended your job.
+Take at least a day before you agree to resign. If you resign, you may lose money that the company would have to pay for ending your job.
 
-When a company cuts jobs, a **worker** who has been there at least a year should get:
+If the company is cutting jobs and you are a **worker** with at least one year there, you should get:
 
-- One month's notice in writing, or a month's pay in its place
-- 15 days' average pay for every full year worked
-- Another 15 days' wages for learning new skills, paid into your account through the government
-- The first chance to come back if the job opens again within a year
+- One month's notice, or one month's pay
+- 15 days' pay for each year you worked
+- 15 days' pay more, to help you learn new skills. This comes through the government
+- The first chance to return, if the job opens again within a year
 
-A place with 300 or more workers also needs government permission first.
+If 300 or more workers are employed there, the company must also ask the government first.
 
-Managers do not get this list. For them the contract decides, so check its notice clause.
+If you are a manager, look at your contract. It decides your notice and pay.
 
-If you were removed for bad behaviour, ask for the reason and the proof in writing. Then get legal help quickly.
+If they say you did something wrong, ask for the reason in writing and get legal help quickly.
 
-Lost your job already? [This guide](https://github.com/ckgiri/will-ai-take-my-job/blob/main/lost-your-job.md) covers money, PF and health cover for the first weeks.
+Already lost your job? [Read what to do in the first weeks](https://github.com/ckgiri/will-ai-take-my-job/blob/main/lost-your-job.md).
 
 ## PF cut but not deposited
 
-PF is your retirement money. You pay 12% of your PF wages and your employer adds the same. It is required at places with 20 or more employees.
+Places with 20 or more employees must give PF. You pay 12% and your company pays 12%.
 
-Sometimes the cut shows on your salary slip and the money never reaches your PF account. Check this twice a year:
+> **Example:** your PF pay is ₹20,000. Each month ₹2,400 is cut from you, and the company adds ₹2,400.
+> Part of the company's share goes to your pension, so your passbook shows it separately.
 
-1. Open your passbook from the [EPFO website](https://www.epfo.gov.in/).
+Check twice a year that the money has arrived:
+
+1. Open your passbook on the [EPFO website](https://www.epfo.gov.in/). EPFO is the government PF office.
 2. Compare each month with your salary slip.
-3. If a month is missing, send [letter 3](#3-my-pf-is-missing) to HR.
-4. No answer in a week? Complain on the [PF complaint website](https://epfigms.gov.in/) or call **14470**.
+3. Is a month missing? Send [letter 3](#3-my-pf-is-missing) to HR.
+4. No answer in a week? Use the [PF complaint website](https://epfigms.gov.in/) or call **14470**.
 
-Attach the salary slips that show the cut. They are your best proof.
+Add the salary slips that show the cut. They are your best proof.
 
 ## Women at work
 
-**Same pay.** A company cannot pay you less than a man, or refuse to hire you, for the same or similar work. This rule protects transgender people too.
+**Same work, same pay.** A company cannot pay you less because you are a woman. This also protects transgender people.
 
-**Having a baby.** At places with 10 or more employees:
+**Having a baby.** This applies at places with 10 or more employees.
 
-- You can take up to **26 weeks** of paid leave, with up to 8 weeks before the birth. It is 12 weeks if you already have two children.
-- You must have worked there for at least 80 days in the 12 months before the due date.
-- A plain paper request is enough. They cannot refuse because you used the wrong form.
-- They cannot remove you because you took this leave.
-- Places with 50 or more employees must offer a crèche.
+- You get up to **26 weeks** of paid leave. Up to 8 of them can be before the birth. If you already have two children, you get 12 weeks.
+- You must have worked there for 80 days in the 12 months before the due date.
+- You can ask on plain paper. They cannot say no because of a wrong form.
+- They cannot remove you for taking this leave.
+- If 50 or more people work there, they must arrange childcare.
 
-**Night work.** You must agree in writing. The company must arrange safe travel.
+**Night work.** They need your written yes, and must give you safe travel.
 
-**Sexual harassment.** You can complain in writing within **three months** of the last incident. The committee can allow three more months for a good reason.
+**Sexual harassment.** Complain in writing within **three months**. You may get three more months if you had a good reason for the delay.
 
-- At places with 10 or more people, go to the company's Internal Committee.
-- At smaller places, or if the complaint is about the owner, go to the Local Committee of your district.
-- You can also file online at [SHe-Box](https://shebox.wcd.gov.in/), the government website for this.
+- If 10 or more people work there, write to the company's Internal Committee.
+- If the place is smaller, or the complaint is about the owner, write to your district's Local Committee.
+- You can also complain online at [SHe-Box](https://shebox.wcd.gov.in/), a government website.
 - In danger now? Call **112**. The women's helpline is **181**.
 
 ## Where to complain
 
 | Your problem | Where to go |
 |---|---|
-| Salary, for most private jobs | Your **state** labour office (list below) |
-| Salary at a bank, railway, airline, telecom company, mine, major port or central government company | [SAMADHAN](https://samadhan.labour.gov.in/), the central government website |
+| Salary, in most private jobs | Your **state** labour office, listed below |
+| Salary, at a bank, railway, airline, telecom company, mine, big port or central government company | [SAMADHAN](https://samadhan.labour.gov.in/), a central government website |
 | PF | [PF complaint website](https://epfigms.gov.in/) or **14470** |
 | Sexual harassment | Internal Committee, Local Committee or [SHe-Box](https://shebox.wcd.gov.in/) |
-| Unfair treatment, at a place with 20 or more workers | The company's grievance committee, within one year |
-| You need a lawyer and cannot pay | [Legal services authority](https://nalsa.gov.in/legal-aid/) or **15100** |
+| Unfair treatment, where 20 or more workers are employed | The company's grievance committee, within one year |
+| You cannot pay for a lawyer | [Free legal aid](https://nalsa.gov.in/legal-aid/) or **15100** |
 
-Not sure if your company is "state" or "central"? Ask any labour office. They will send you to the right one.
+Not sure which one? Ask at any labour office.
 
 **State labour offices**
 
 [Andhra Pradesh](https://labour.ap.gov.in/) · [Delhi](https://labour.delhi.gov.in/) · [Gujarat](https://col.gujarat.gov.in/) · [Haryana](https://hrylabour.gov.in/) · [Karnataka](https://karmikaspandana.karnataka.gov.in/) · [Kerala](https://lc.kerala.gov.in/) · [Maharashtra](https://mahakamgar.maharashtra.gov.in/) · [Tamil Nadu](https://labour.tn.gov.in/) · [Telangana](https://labour.telangana.gov.in/) · [Uttar Pradesh](https://uplabour.gov.in/)
 
-For other states, search for your state's name and "labour department", and choose an address ending in **gov.in**.
+Is your state missing? Search for its name and "labour department". Open the address that ends in **gov.in**.
 
-**Free legal help** is open to all women, children, factory and industrial workers, people from Scheduled Castes and Scheduled Tribes, and people with disabilities. Others can get it if they earn below a limit set by the state.
+**Who gets a free lawyer?** All women and children, industrial workers, people from Scheduled Castes and Scheduled Tribes, and people with disabilities. Others can get one if they earn less than their state's limit.
 
 > [!CAUTION]
-> Be careful with anyone who promises to "recover" your salary for a fee paid first. Government complaint websites never need your bank password or OTP to pay you.
+> Do not pay anyone who promises to get your salary back for a fee first. Never share your OTP or bank password.
 
 ## Letters you can copy
 
-Change the words in [brackets]. Send by email so you have the date.
+Click a letter to open it. Change the words in [brackets], and send it by email.
 
 ### 1. My salary has not been paid
+
+<details><summary><b>Open letter 1</b></summary>
 
 > **Subject: Salary for [month] not received**
 >
 > Dear [name],
 >
-> My salary for [month], ₹[amount], was due by the 7th of [next month]. I have not received it.
+> I have not received my salary for [month]. The amount is ₹[amount]. It was due by the 7th of [next month].
 >
-> Under section 17 of the Code on Wages, 2019, monthly wages must be paid before the end of the seventh day of the next month.
+> Section 17 of the Code on Wages, 2019 says monthly wages must be paid by the end of the seventh day of the next month.
 >
-> Please pay it by [date, seven days from now], or write to me with the reason for the delay. If it is not paid, I will have to complain to the labour office.
+> Please pay it by [date, seven days from now], or tell me in writing why it is late. If it is not paid, I will complain to the labour office.
 >
 > Regards,
 > [Name, employee number, phone]
 
-### 2. My final salary is late
+</details>
 
-> **Subject: Final wages not received, last working day [date]**
+### 2. My last salary is late
+
+<details><summary><b>Open letter 2</b></summary>
+
+> **Subject: Last salary not received, last working day [date]**
 >
 > Dear [name],
 >
-> My last working day was [date]. My final wages are still unpaid.
+> My last working day was [date]. I have not received my last salary.
 >
-> Section 17(2) of the Code on Wages, 2019 says these must be paid within two working days. Please pay them now and send me a list of all amounts, including leave, gratuity and any cuts, with the reason for each cut.
+> Section 17(2) of the Code on Wages, 2019 says it must be paid within two working days. Please pay it now.
 >
-> Please also send my relieving letter, experience letter and Form 16.
+> Please also send me a list of all amounts, including leave, gratuity and any cuts, with the reason for each cut. I also need my relieving letter, experience letter and Form 16.
 >
 > Regards,
 > [Name, employee number, phone]
 
+</details>
+
 ### 3. My PF is missing
+
+<details><summary><b>Open letter 3</b></summary>
 
 > **Subject: PF not deposited for [months]**
 >
 > Dear [name],
 >
-> My salary slips show PF cut for [months]. My PF passbook does not show these amounts.
+> My salary slips show PF cut for [months]. My PF passbook does not show this money.
 >
-> Please deposit the missing money, both my share and the company's, and send me proof by [date]. If I do not hear from you, I will complain to the PF office.
+> Please deposit my share and the company's share, and send me proof by [date]. If I do not hear from you, I will complain to the PF office.
 >
 > Regards,
 > [Name, UAN, employee number]
 
+</details>
+
 ### 4. Complaint to the labour office
 
-> **Subject: Complaint about unpaid wages**
+<details><summary><b>Open letter 4</b></summary>
+
+> **Subject: Complaint about unpaid salary**
 >
 > I worked at [company, full address] as [job] from [date] to [date or "now"]. My monthly pay is ₹[amount].
 >
-> I have not been paid for [months]. The total due is ₹[amount]. I wrote to the company on [dates] and [got no reply / was refused].
+> I have not been paid for [months]. The company owes me ₹[amount]. I wrote to them on [dates] and [got no reply / they refused].
 >
-> Please help me get my wages. I attach my offer letter, salary slips, bank statement and emails.
+> Please help me get my salary. I have attached my offer letter, salary slips, bank statement and emails.
 >
 > [Name, address, phone]
+
+</details>
 
 ## Questions people ask
 
 **Can they fire me for complaining?**
-Some companies may try. Put your request in writing first, because it shows the complaint came before the trouble. Call 15100 if you are threatened.
+Some companies may try. Send your email before you complain, so the dates are on your side. If they threaten you, call 15100.
 
-**I never got an offer letter. Do I still have rights?**
-Yes. Bank entries, messages, an ID card or attendance records can show that you worked there.
+**I never got an offer letter. Do I have rights?**
+Yes. Bank entries, messages, an ID card or attendance records can show you worked there.
 
-**They pay me in cash.**
-Write down each date and amount. Send a message after every payment, such as "Received ₹15,000 for November today."
+**They pay me in cash. How do I prove it?**
+Write down every date and amount. After each payment, send a message such as "Received ₹15,000 for November today."
 
-**Can the company keep my original certificates?**
-Ask for them back in writing. You should not have to leave your degree with an employer. If they refuse, get legal advice.
+**They are keeping my original certificates.**
+Ask for them back by email. If they refuse, call 15100.
 
 **They will not give me a relieving letter.**
-Ask in writing, and keep your resignation email and its reply. A new employer may accept those with your last salary slips. If you left before your notice or bond ended, the company may have a stronger case for refusing.
+Ask by email. Save your resignation email and the reply. A new company may accept those with your salary slips. If you left before your notice or bond ended, the company may have a stronger reason to refuse.
 
-**My salary slip has a small "basic" and many allowances. Is that fine?**
-Allowances above half of your total pay are now added back when PF and gratuity are worked out. This can raise your PF cut and also your savings.
+**My basic pay is small and my allowances are big. Is that allowed?**
+If allowances are more than half of your pay, the extra part now counts as basic when PF and gratuity are worked out. Your PF cut may go up, and so will your savings.
 
-**I am a freelancer and a client has not paid me.**
-The wage laws do not cover you. Your contract does. If your business is registered as a small business (Udyam), you may be able to use the [MSME late payment website](https://samadhaan.msme.gov.in/).
+**I am a freelancer and my client has not paid.**
+These laws do not cover you, but your contract does. If you are registered as a small business (Udyam), try the [late payment website for small businesses](https://samadhaan.msme.gov.in/).
 
-**How fast can I take out my PF after losing a job?**
-You can take 75% straight away and the rest after 12 months. In November 2026 the PF board agreed to change this to 90% and two months. No official start date was found when this page was checked.
+**I lost my job. When can I take out my PF?**
+You can take 75% now and the rest after 12 months. A change to 90% and two months was agreed in November 2026. No start date had been found when this page was checked.
 
 **Do I need a lawyer?**
-You can complain to the labour office without one. Get one if the amount is large, you were removed unfairly, or you receive a legal notice.
+You can complain to the labour office without one. Get one if the amount is big, you were removed unfairly, or you get a legal notice.
 
 ## References
 
