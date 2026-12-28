@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="भारत के श्रम कानून। काम पर आपके अधिकार, आसान हिंदी में।" font-family="'Nirmala UI', 'Noto Sans Devanagari', 'Segoe UI', Arial, Helvetica, sans-serif">
+<rect width="1200" height="360" rx="16" fill="#2b2350"/>
+<text x="60" y="140" font-size="60" font-weight="700" fill="#fff">भारत के</text><text x="60" y="208" font-size="60" font-weight="700" fill="#fff">श्रम कानून</text>
+<text x="60" y="262" font-size="23" fill="#cfc8ee">काम पर आपके अधिकार, आसान हिंदी में</text>
+<rect x="680" y="55" width="440" height="250" rx="16" fill="#fff"/>
+<text x="720" y="108" font-size="25" fill="#2b2350" font-weight="700">सैलरी स्लिप: नवंबर</text>
+<g font-size="18" fill="#5f5a75"><text x="720" y="148">काम के दिन</text><text x="720" y="180">आखिरी तारीख</text><text x="720" y="212">मिला</text></g>
+<g font-size="18" fill="#2b2350" text-anchor="end" font-weight="700"><text x="1080" y="148">30 में से 30</text><text x="1080" y="180">7 दिसंबर</text><text x="1080" y="212">₹0</text></g>
+<rect x="720" y="232" width="360" height="50" rx="10" fill="#ffc145"/>
+<text x="900" y="265" font-size="21" fill="#2b2350" text-anchor="middle" font-weight="700">आज ही लिखकर माँगें</text>
+</svg>

@@ -12,6 +12,10 @@
 </p>
 
 <p align="center">
+  <b>English</b> · <a href="README.hi.md">हिंदी में पढ़ें</a>
+</p>
+
+<p align="center">
 
 [Your rights](#your-rights-on-one-page) · [Are you covered?](#are-you-covered) · [Salary not paid](#salary-not-paid) · [Leaving a job](#leaving-a-job) · [Asked to go](#asked-to-go) · [PF missing](#pf-cut-but-not-deposited) · [Women at work](#women-at-work) · [Where to complain](#where-to-complain) · [Letters](#letters-you-can-copy) · [Questions](#questions-people-ask) · [References](#references)
 
