@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Labour Laws in India. Your rights at work, in plain English." font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+<rect width="1200" height="360" rx="16" fill="#2b2350"/>
+<text x="60" y="140" font-size="60" font-weight="700" fill="#fff">Labour Laws</text><text x="60" y="208" font-size="60" font-weight="700" fill="#fff">in India</text>
+<text x="60" y="262" font-size="23" fill="#cfc8ee">Your rights at work, in plain English</text>
+<rect x="680" y="55" width="440" height="250" rx="16" fill="#fff"/>
+<text x="720" y="108" font-size="25" fill="#2b2350" font-weight="700">Salary slip: November</text>
+<g font-size="18" fill="#5f5a75"><text x="720" y="148">Days worked</text><text x="720" y="180">Pay due by</text><text x="720" y="212">Received</text></g>
+<g font-size="18" fill="#2b2350" text-anchor="end" font-weight="700"><text x="1080" y="148">30 of 30</text><text x="1080" y="180">7 December</text><text x="1080" y="212">₹0</text></g>
+<rect x="720" y="232" width="360" height="50" rx="10" fill="#ffc145"/>
+<text x="900" y="265" font-size="21" fill="#2b2350" text-anchor="middle" font-weight="700">Ask for it in writing today</text>
+</svg>

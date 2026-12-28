@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+<rect width="1280" height="640" fill="#2b2350"/>
+<g font-size="88" font-weight="700" letter-spacing="-2" fill="#fff"><text x="80" y="236">Labour Laws</text><text x="80" y="332">in India</text></g>
+<g font-size="32" fill="#cfc8ee"><text x="82" y="408">Your rights at work,</text><text x="82" y="450">in plain English</text></g>
+<text x="82" y="560" font-size="26" fill="#ffc145">github.com/ckgiri/labour-laws-india</text>
+<rect x="680" y="150" width="520" height="340" rx="20" fill="#fff"/>
+<text x="725" y="220" font-size="32" fill="#2b2350" font-weight="700">Salary slip: November</text>
+<g font-size="23" fill="#5f5a75"><text x="725" y="275">Days worked</text><text x="725" y="318">Pay due by</text><text x="725" y="361">Received</text></g>
+<g font-size="23" fill="#2b2350" text-anchor="end" font-weight="700"><text x="1155" y="275">30 of 30</text><text x="1155" y="318">7 December</text><text x="1155" y="361">₹0</text></g>
+<rect x="725" y="392" width="430" height="66" rx="13" fill="#ffc145"/>
+<text x="940" y="434" font-size="26" fill="#2b2350" text-anchor="middle" font-weight="700">Ask for it in writing today</text>
+</svg>
